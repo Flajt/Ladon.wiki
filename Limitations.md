@@ -15,3 +15,4 @@ Currently this project has the following limitations:
 - No Labels (can be addressed)
 - No Sharing (can be addressed)
 - No Other Backup Service Than Google Drive (can be addressed)
+- No Security Audit (can be addressed)
