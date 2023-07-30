@@ -19,6 +19,7 @@ No, all core features:
 Are free and will remain free!
 I'm considering adding **some** additional features, which are optional and can be unlocked for a subscription or single payment. 
 
+<br>
 
 Feel free to look around, if you think something is missing create an issue or discussion for it.
 
