@@ -2,7 +2,7 @@ Most of the limitations are not permanent and can be addressed if there is deman
 
 Currently this project has the following limitations:
 
-- No IOS support
+- No IOS support (research needed)
 - No Desktop support (can be addressed)
 - No Browser Support (will not be addressed)
 - No Multi Device Support (e.g. multiple smartphones & tablets) (can be addressed)
@@ -14,3 +14,4 @@ Currently this project has the following limitations:
 - No Import From Other Services Support (can be addressed)
 - No Labels (can be addressed)
 - No Sharing (can be addressed)
+- No Other Backup Service Than Google Drive (can be addressed)
