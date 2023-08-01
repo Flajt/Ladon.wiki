@@ -4,7 +4,8 @@ Currently this project has the following limitations:
 
 - No IOS support (research needed)
 - No Desktop support (can be addressed)
-- No Browser Support (will not be addressed)
+- No Browser Support (can be addressed)
+- No Web Version (will not be addressed)
 - No Multi Device Support (e.g. multiple smartphones & tablets) (can be addressed)
 - No Multi Language Support (can be addressed)
 - No Attachment Support (can be addressed)
